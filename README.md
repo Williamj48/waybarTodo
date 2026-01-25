@@ -82,13 +82,15 @@ hyprtodo
 ## Requirements
 
 - Python 3.8+
-- Linux with system tray support
+- Linux with Waybar
+- The pyproject.toml file outlines dependencies
+- Textual library 
+- Qt library
 
 ## Future Plans
 
 - 🔄 Google Tasks API integration for cloud sync
 - 📱 Additional export formats
-- 🔔 Desktop notifications for reminders
 
 ## Contributing
 
