@@ -5,3 +5,4 @@ venv
 packaging_tutorial
 hyprtodo/dist
 versions
+.gitignore

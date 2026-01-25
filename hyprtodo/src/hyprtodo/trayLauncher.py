@@ -31,7 +31,10 @@ class TodoTray:
         self.tray.show()
         self.tray.activated.connect(self.on_tray_click)
 
-        self.lock_file = Path.home() / ".cache" / "hyprtodo-tray.lock"
+        self.lock_file = (
+            Path.home() / ".cache" / "hyprtodo-tray.lock"
+        )  # OS level mutex it can lock and unlock
+        # and it sits in memory
         self.lock_file.parent.mkdir(parents=True, exist_ok=True)
 
         try:
